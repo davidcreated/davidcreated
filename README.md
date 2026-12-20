@@ -1,8 +1,1 @@
-
-![matrix](matrix.svg)
-
-<h1 align="center">
-  :smiling_imp:
-</h1>
-
----
+[![Hi, I'm David, a software engineer](chat.svg)](https://mobilebydavid.dev)
